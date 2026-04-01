@@ -12,6 +12,11 @@ Built with a focus on **Data Integrity**, **Scalability**, and **Analytical Insi
 
 -----
 
+## 📊 Database Design (ERD)
+![OTT Platform ER Diagram](./OTTPlatformDB_Diagram.png)
+
+-----
+
 ## 🚀 Key Technical Features
 
 ### 🏗️ Database Architecture (DDL)
